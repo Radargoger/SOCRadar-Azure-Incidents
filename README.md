@@ -509,7 +509,7 @@ blurred.
 ![SOCRadar incident in Microsoft Sentinel](docs/images/example-incident.png)
 
 The alert fields in **Logs** for several alarms: main type, sub type, the rule that took the
-alarm, the SOCRadar severity and the alert severity it maps to.
+alarm, the SOCRadar severity and the alert severity it maps to. The values are blurred.
 
 ![SOCRadar alert fields in Logs](docs/images/example-alert-fields.png)
 
